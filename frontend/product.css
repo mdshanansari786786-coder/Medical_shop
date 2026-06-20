@@ -1,0 +1,57 @@
+*{
+  
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(/image/slider1.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
+    background-size: cover;
+    background-color: #f0f0f0;
+}
+
+.footer{
+    margin: auto; 
+    box-sizing: border-box;
+    border: solid;
+    border-radius: 5px;
+    display: flex;
+    background-color: rgba(122, 109, 109, 0.336);
+
+}
+
+.footer div a{
+    text-decoration: none;
+    display: inline-table;
+    color: black;
+    font-weight: bold;
+    
+}
+.footer div{
+    margin: auto;
+}
+
+.socialmedia svg{
+    margin: 15px;
+    text-align: center;
+}
+.card {
+      border: none;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+     .card img {
+      /* object-fit: cover; */
+      height: 450px;
+    }
+    
+    .btn-success {
+      width: 100%;
+      border-radius: 10px;
+    }

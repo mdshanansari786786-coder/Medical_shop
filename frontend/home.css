@@ -1,0 +1,123 @@
+*{
+  
+    margin: 0;
+    padding: 0;
+     box-sizing: border-box;
+}
+body{
+    background-image: url(/image/slider1.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
+    background-size: cover;
+    background-color: #2e2727;
+    font-family: sans-serif;
+}
+
+.features{
+    display: flex;
+    margin: auto;
+    padding: 12px;
+    height: auto;
+    display: inline-block;
+    box-sizing: border-box;
+
+}
+    
+.features div{
+    display: flex;
+    border-style: solid ;
+    border-radius: 10px;
+    height: auto;
+    width: auto;
+    margin: 10px;
+    padding: 20px;
+    display: inline-block;
+    background-color: aquamarine;
+    
+
+}
+.features img{
+    width: 80px;
+    height: 80px;
+    display: block;
+    margin: auto;
+}
+.features h3{
+    display: block;
+    margin: auto;
+    font-size: medium;
+}
+.title{
+    margin: 15px;
+    
+    color: rgb(238, 170, 170);
+  text-shadow: 1px 1px 2px black, 0 0 25px blue, 0 0 5px red;
+}
+.service div h2{
+    text-shadow: 0 0 3px #ff0000;
+    margin: auto;
+    padding: 10px;
+
+}
+.service{
+    margin: auto;
+    padding: 10px;
+    display: flex;
+    height: auto;
+    width: 1359px;
+}
+.service div{
+    border: solid;
+    display: inline-block;
+    border-radius: 10px;
+    margin: 5px;
+    width: 430px;
+    text-align: center;
+    background-color: #c0ebda;
+
+}
+.service svg{
+    margin: 10px;
+}
+.footer{
+    margin: auto; 
+    box-sizing: border-box;
+    border: solid;
+    border-radius: 5px;
+    display: flex;
+    background-color: rgba(122, 109, 109, 0.336);
+
+}
+
+.footer div a{
+    text-decoration: none;
+    display: inline-table;
+    color: black;
+    font-weight: bold;
+    
+}
+.footer div{
+    margin: auto;
+}
+
+.socialmedia svg{
+    margin: 15px;
+    text-align: center;
+}
+ .card {
+      border: none;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+     .card img {
+      object-fit: cover;
+      height: 450px;
+    }
+    .btn-success {
+      width: 100%;
+      border-radius: 10px;
+    }

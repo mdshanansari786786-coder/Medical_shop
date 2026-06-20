@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>All Products</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<nav class="navbar navbar-dark bg-dark">
+  <div class="container-fluid">
+    <span class="navbar-brand">All Products</span>
+    <a href="admin.html" class="btn btn-outline-light">⬅ Back</a>
+  </div>
+</nav>
+
+<div class="container mt-4">
+  <div id="productList" class="row"></div>
+</div>
+
+<script>
+async function loadProducts() {
+  try {
+    const res = await fetch("http://localhost:3030/admin/products");
+    if (!res.ok) throw new Error("Server error");
+    const data = await res.json();
+    const container = document.getElementById("productList");
+    container.innerHTML = "";
+
+    Object.keys(data).forEach(category => {
+      const catProducts = data[category];
+      if (!Array.isArray(catProducts)) return;
+
+      const catTitle = document.createElement("h3");
+      catTitle.innerText = category;
+      container.appendChild(catTitle);
+
+      catProducts.forEach(item => {
+        const card = document.createElement("div");
+        card.className = "card mb-2 p-3 col-md-4";
+        card.innerHTML = `
+          <b>${item.name}</b><br>
+          Expires: ${item["Expires on or after"]}<br>
+          Price: ₹${item.price}<br>
+          Qty: ${item.quantity}<br>
+          <button class="btn btn-sm btn-primary mt-2" onclick="editProduct('${category}','${item.id}')">Edit</button>
+          <button class="btn btn-sm btn-danger mt-2" onclick="deleteProduct('${category}','${item.id}')">Delete</button>
+        `;
+        container.appendChild(card);
+      });
+    });
+  } catch(err) {
+    console.error(err);
+    alert("Error loading products!");
+  }
+}
+
+async function deleteProduct(category, id) {
+  if(!confirm("Are you sure?")) return;
+  await fetch("http://localhost:3030/admin/delete-product", {
+    method: "DELETE",
+    headers: {"Content-Type":"application/json"},
+    body: JSON.stringify({category,id})
+  });
+  alert("Product deleted!");
+  loadProducts();
+}
+
+function editProduct(category,id){
+  window.location.href = `edit-product.html?category=${category}&id=${id}`;
+}
+
+loadProducts();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,154 @@
+{
+  "letest_product": [
+    {
+      "id": 1,
+      "name": "Vicco Narayani Cream 30 gm",
+      "Expires on or after": "31-03-2027",
+      "description": "Vicco Narayani Cream is a a perfect blend of a variety of medicinal oils which helps to treat all the joint pains of the body, backache and muscular pains",
+      "image": "https://images.apollo247.in/pub/media/catalog/product/V/I/VIC0091_1_1.jpg?tr=w-264,q-80,f-webp,dpr-1,c-at_max",
+      "price": 58,
+      "quantity": 10
+    }
+  ],
+  "baby_care": [
+    {
+      "id": 1,
+      "name": "Philips Avent Natural Feeding Bottle, 260 ml",
+      "Expires on or after": "15-08-2030",
+      "description": "Philips Avent Natural Feeding Bottle is specially designed to help your baby learn bottle feeding. Get your time to enjoy with your little ones and let them get the best of breast and bottle feeding. The bottles have soft nipples that give your baby the feel of natural breastfeeding and encourage them to latch on to it and enjoy sucking and feeding. Now switch between breastfeeding and bottle feeding without causing any discomfort to your baby.",
+      "image": "https://images.apollo247.in/pub/media/catalog/product/a/v/ave0205_1.jpg?tr=w-264,q-80,f-webp,dpr-1,c-at_max",
+      "price": 585,
+      "quantity": 10
+    }
+  ],
+  "Baby_care": [
+    {
+      "name": "Philips Avent Natural Feeding Bottle, 260 ml",
+      "expires_on_or_after": "15-08-2030",
+      "description": "Philips Avent Natural Feeding Bottle is specially designed to help your baby learn bottle feeding. Get your time to enjoy with your little ones and let them get the best of breast and bottle feeding. The bottles have soft nipples that give your baby the feel of natural breastfeeding and encourage them to latch on to it and enjoy sucking and feeding. Now switch between breastfeeding and bottle feeding without causing any discomfort to your baby.\n\n\nHave a query?\n\n\n",
+      "image": "https://images.apollo247.in/pub/media/catalog/product/a/v/ave0205_1.jpg?tr=w-264,q-80,f-webp,dpr-1,c-at_max",
+      "price": 585,
+      "quantity": 10,
+      "category": "Baby_care",
+      "id": 1
+    }
+  ],
+  "Skin Care": [
+    {
+      "name": " Nivea Men Dark Spot Reduction Face Wash 50 gm",
+      "expires_on_or_after": "30-11-2027",
+      "description": "The Nivea Men Dark Spot Reduction Face Wash helps provide multiple benefits to the skin and gives you a clean and clear face. It is effective in reducing the appearance of spots on the skin and makes the facial skin feel cool and refreshed. It helps clear the oil and tightens the pores for up to 12 hours long. Now get healthy and fresh-looking skin along with wit a deep cleansing effect every time you wash your face.",
+      "image": "https://images.apollo247.in/pub/media/catalog/product/N/I/NIV0104_1-AUG23_1.jpg?tr=w-264,q-80,f-webp,dpr-1,c-at_max",
+      "price": 110.5,
+      "quantity": 10,
+      "category": "Skin Care",
+      "id": 1
+    },
+    {
+      "name": " Nivea Men Dark Spot Reduction Face Wash 50 gm",
+      "expires_on_or_after": "30-11-2027",
+      "description": "The Nivea Men Dark Spot Reduction Face Wash helps provide multiple benefits to the skin and gives you a clean and clear face. It is effective in reducing the appearance of spots on the skin and makes the facial skin feel cool and refreshed. It helps clear the oil and tightens the pores for up to 12 hours long. Now get healthy and fresh-looking skin along with wit a deep cleansing effect every time you wash your face.",
+      "image": "https://images.apollo247.in/pub/media/catalog/product/N/I/NIV0104_1-AUG23_1.jpg?tr=w-264,q-80,f-webp,dpr-1,c-at_max",
+      "price": 110.5,
+      "quantity": 10,
+      "category": "Skin Care",
+      "id": 2
+    }
+  ],
+  "sexual health": [
+    {
+      "name": "Fast&Up Delay Peach Flavour with Fenugreek, Shatavari, Brahmi, Improves Vitality, 20",
+      "expires_on_or_after": "01-08-2026",
+      "description": "Fast&Up Man Extend is an innovative blend of scientifically backed ingredients including Korean arginine, testofen®, brahmi, and shatavari. This effervescent tablet is designed to enhance sexual performance and vitality by providing 3X the energy and 4X the vigour for prolonged enjoyment. Testofen® promotes increased testosterone levels, further boosting sexual vitality. Plus, a combination of Arginine, Citrulline, and Ornithine enhances blood flow to sexual organs, thereby improving libido.",
+      "image": "https://images.apollo247.in/pub/media/catalog/product/f/a/fas0208-1_1_.jpg?tr=w-264,q-80,f-webp,dpr-1,c-at_max",
+      "price": 396.5,
+      "quantity": 10,
+      "category": "sexual health",
+      "id": 1
+    }
+  ],
+  "Ayuvedic": [
+    {
+      "id": "01",
+      "name": "Dhootapapeshwar Shatavari kalpa Granules, 600 gm",
+      "expires_on_or_after": "31-07-2028",
+      "description": "Dhootapapeshwar Shatavari Kalpa Granules, 600 gm is a powerful Ayurvedic medicine that offers numerous benefits for your health and well-being.\n\nThis proprietary formula, manufactured by Shree Dhootapapeshwar Limited, enhances your immune system and boosts your overall health.",
+      "image": "https://images.apollo247.in/pub/media/catalog/product/D/H/DHO0134_1-JULY23_1.jpg?tr=w-264,q-80,f-webp,dpr-1,c-at_max",
+      "price": "411",
+      "quantity": "10",
+      "category": "Ayuvedic"
+    },
+    {
+      "id": "02",
+      "name": "Dhootapapeshwar Shatavari kalpa Granules, 600 gm",
+      "expires_on_or_after": "31-07-2028",
+      "description": "Dhootapapeshwar Shatavari Kalpa Granules, 600 gm is a powerful Ayurvedic medicine that offers numerous benefits for your health and well-being.\n\nThis proprietary formula, manufactured by Shree Dhootapapeshwar Limited, enhances your immune system and boosts your overall health.",
+      "image": "https://images.apollo247.in/pub/media/catalog/product/D/H/DHO0134_1-JULY23_1.jpg?tr=w-264,q-80,f-webp,dpr-1,c-at_max",
+      "price": "411",
+      "quantity": "10",
+      "category": "Ayuvedic"
+    },
+    {
+      "id": "03",
+      "name": "Dhootapapeshwar Shatavari kalpa Granules, 600 gm",
+      "expires_on_or_after": "31-07-2028",
+      "description": "Dhootapapeshwar Shatavari Kalpa Granules, 600 gm is a powerful Ayurvedic medicine that offers numerous benefits for your health and well-being.\n\nThis proprietary formula, manufactured by Shree Dhootapapeshwar Limited, enhances your immune system and boosts your overall health.",
+      "image": "https://images.apollo247.in/pub/media/catalog/product/D/H/DHO0134_1-JULY23_1.jpg?tr=w-264,q-80,f-webp,dpr-1,c-at_max",
+      "price": "411",
+      "quantity": "10",
+      "category": "Ayuvedic"
+    },
+    {
+      "id": "04",
+      "name": "Dhootapapeshwar Shatavari kalpa Granules, 600 gm",
+      "expires_on_or_after": "31-07-2028",
+      "description": "Dhootapapeshwar Shatavari Kalpa Granules, 600 gm is a powerful Ayurvedic medicine that offers numerous benefits for your health and well-being.\n\nThis proprietary formula, manufactured by Shree Dhootapapeshwar Limited, enhances your immune system and boosts your overall health.",
+      "image": "https://images.apollo247.in/pub/media/catalog/product/D/H/DHO0134_1-JULY23_1.jpg?tr=w-264,q-80,f-webp,dpr-1,c-at_max",
+      "price": "411",
+      "quantity": "10",
+      "category": "Ayuvedic"
+    },
+    {
+      "id": "05",
+      "name": "Dhootapapeshwar Shatavari kalpa Granules, 600 gm",
+      "expires_on_or_after": "31-07-2028",
+      "description": "Dhootapapeshwar Shatavari Kalpa Granules, 600 gm is a powerful Ayurvedic medicine that offers numerous benefits for your health and well-being.\n\nThis proprietary formula, manufactured by Shree Dhootapapeshwar Limited, enhances your immune system and boosts your overall health.",
+      "image": "https://images.apollo247.in/pub/media/catalog/product/D/H/DHO0134_1-JULY23_1.jpg?tr=w-264,q-80,f-webp,dpr-1,c-at_max",
+      "price": "411",
+      "quantity": "10",
+      "category": "Ayuvedic"
+    },
+    {
+      "id": "06",
+      "name": "Dhootapapeshwar Shatavari kalpa Granules, 600 gm",
+      "expires_on_or_after": "31-07-2028",
+      "description": "Dhootapapeshwar Shatavari Kalpa Granules, 600 gm is a powerful Ayurvedic medicine that offers numerous benefits for your health and well-being.\n\nThis proprietary formula, manufactured by Shree Dhootapapeshwar Limited, enhances your immune system and boosts your overall health.",
+      "image": "https://images.apollo247.in/pub/media/catalog/product/D/H/DHO0134_1-JULY23_1.jpg?tr=w-264,q-80,f-webp,dpr-1,c-at_max",
+      "price": "411",
+      "quantity": "10",
+      "category": "Ayuvedic"
+    },
+    {
+      "id": "07",
+      "name": "Dhootapapeshwar Shatavari kalpa Granules, 600 gm",
+      "expires_on_or_after": "31-07-2028",
+      "description": "Dhootapapeshwar Shatavari Kalpa Granules, 600 gm is a powerful Ayurvedic medicine that offers numerous benefits for your health and well-being.\n\nThis proprietary formula, manufactured by Shree Dhootapapeshwar Limited, enhances your immune system and boosts your overall health.",
+      "image": "https://images.apollo247.in/pub/media/catalog/product/D/H/DHO0134_1-JULY23_1.jpg?tr=w-264,q-80,f-webp,dpr-1,c-at_max",
+      "price": "411",
+      "quantity": "10",
+      "category": "Ayuvedic"
+    }
+  ],
+  "Letest product": [
+    {
+      "id": "01",
+      "name": "Dhootapapeshwar Shatavari kalpa Granules, 600 gm",
+      "expires_on_or_after": "31-07-2028",
+      "description": "Dhootapapeshwar Shatavari Kalpa Granules, 600 gm is a powerful Ayurvedic medicine that offers numerous benefits for your health and well-being.\n\nThis proprietary formula, manufactured by Shree Dhootapapeshwar Limited, enhances your immune system and boosts your overall health.",
+      "image": "https://images.apollo247.in/pub/media/catalog/product/D/H/DHO0134_1-JULY23_1.jpg?tr=w-264,q-80,f-webp,dpr-1,c-at_max",
+      "price": "411",
+      "quantity": "10",
+      "category": "Letest product"
+    }
+  ]
+}

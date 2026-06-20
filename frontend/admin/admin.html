@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard </title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div class="d-flex" id="wrapper">
+    <div class="bg-dark text-white p-3" id="sidebar">
+      <h3 class="text-center mb-4">Admin Panel</h3>
+      <ul class="nav flex-column">
+        <li class="nav-item"><a href="admin.html" class="nav-link text-white">📊 Dashboard</a></li>
+        <li class="nav-item"><a href="product.html" class="nav-link text-white">💊 Add Products</a></li>
+        <li class="nav-item"><a href="show-products.html" class="nav-link text-white">💊 Edit/Delete</a></li>
+    
+        <li class="nav-item"><a href="order.html" class="nav-link text-white">🛒 Orders</a></li>
+        <li class="nav-item"><a href="user.html" class="nav-link text-white">👥 Customers</a></li>
+        <li class="nav-item"><a href="message.html" class="nav-link text-white">👥 Message Box</a></li>
+        
+      </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div id="page-content-wrapper" class="w-100 p-4">
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 id="page-title">Dashboard</h2>
+        
+      </div>
+
+      <!-- Dashboard Cards -->
+      <div id="dashboard" class="content-section">
+        <div class="row g-3">
+          <div class="col-md-3">
+            <div class="card text-bg-primary shadow">
+              <div class="card-body">
+                <h5>Total Products</h5>
+                <h3 id="total-products">128</h3>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="card text-bg-success shadow">
+              <div class="card-body">
+                <h5>Total Orders</h5>
+                <h3 id="total-orders">87</h3>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="card text-bg-warning shadow">
+              <div class="card-body">
+                <h5>Total Customers</h5>
+                <h3 id="total-customers">56</h3>
+              </div>
+            </div>
+          </div>
+        
+        </div>
+
+        <!-- Chart -->
+        <div class="card mt-4 shadow">
+          <div class="card-body">
+            <h5 class="card-title">Sales Overview</h5>
+            <canvas id="salesChart" height="100"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Placeholder Sections -->
+      <div id="products" class="content-section d-none">
+        <h4>Products Management</h4>
+        <p>View, edit, or add products here.</p>
+      </div>
+
+      <div id="orders" class="content-section d-none">
+        <h4>Orders Management</h4>
+        <p>Track and manage customer orders.</p>
+      </div>
+
+      <div id="customers" class="content-section d-none">
+        <h4>Customers</h4>
+        <p>View customer details and activity.</p>
+      </div>
+
+      <div id="settings" class="content-section d-none">
+        <h4>Settings</h4>
+        <p>Change admin settings here.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

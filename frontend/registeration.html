@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register</title>
+ <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #4e73df, #1cc88a);
+}
+
+/* Main Container */
+.login-container {
+  background: rgba(255, 255, 255, 0.95);
+  width: 380px;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(10px);
+  animation: fadeIn 0.6s ease;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Heading */
+.login-container h2 {
+  text-align: center;
+  margin-bottom: 22px;
+  color: #333;
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Input Group */
+.input-group {
+  margin-bottom: 12px;
+}
+
+.input-group label {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 4px;
+  display: block;
+}
+
+/* Inputs */
+.input-group input {
+  width: 100%;
+  padding: 11px 14px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 14px;
+  transition: 0.25s ease;
+  background: #f9f9ff;
+}
+
+.input-group input:focus {
+  border-color: #4e73df;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(78, 115, 223, 0.15);
+}
+
+/* Button */
+button {
+  width: 100%;
+  margin-top: 12px;
+  padding: 13px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #4e73df, #1cc88a);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  opacity: 0.95;
+}
+
+/* Footer text */
+.footer-text {
+  text-align: center;
+  margin-top: 14px;
+  font-size: 13px;
+  color: #666;
+}
+
+.footer-text a {
+  color: #4e73df;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.footer-text a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .login-container {
+    width: 92%;
+    padding: 24px;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+<div class="login-container">
+  <h2>Register</h2>
+
+  <form id="registerForm">
+    <div class="input-group">
+      <label>Name</label>
+      <input type="text" id="username" required>
+    </div>
+
+    <div class="input-group">
+      <label>Number</label>
+      <input type="number" id="number" required>
+    </div>
+
+    <div class="input-group">
+      <label>Address</label>
+      <input type="text" id="address" required>
+    </div>
+
+    <div class="input-group">
+      <label>Email</label>
+      <input type="email" id="email" required>
+    </div>
+
+    <div class="input-group">
+      <label>Password</label>
+      <input type="password" id="password" required>
+    </div>
+
+    <button type="submit">Register</button>
+  </form>
+  <div class="footer-text">
+  Already have an account? <a href="login.html">Login</a>
+</div>
+
+</div>
+
+
+<script>
+document.getElementById("registerForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+
+  const username = document.getElementById("username").value;
+  const number = document.getElementById("number").value;
+  const address = document.getElementById("address").value;
+  const email = document.getElementById("email").value;
+  const password = document.getElementById("password").value;
+
+  const res = await fetch("http://localhost:3030/user/register", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ username, number, address, email, password })
+  });
+
+  const data = await res.json();
+
+  if (data.success) {
+    alert("✅ Registration successful!");
+    window.location.href = "login.html"; // redirect to login
+  } else {
+    alert("❌ " + data.message);
+  }
+});
+</script>
+
+</body>
+</html>

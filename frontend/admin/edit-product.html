@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Edit Product</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<nav class="navbar navbar-dark bg-dark">
+  <div class="container-fluid">
+    <span class="navbar-brand">Edit Product</span>
+    <a href="show-products.html" class="btn btn-outline-light">⬅ Back</a>
+  </div>
+</nav>
+
+<div class="container mt-4">
+  <div class="card p-4 shadow-lg">
+    <form id="editForm">
+      <div class="mb-3"><label>Name</label><input id="name" class="form-control"></div>
+      <div class="mb-3"><label>Description</label><textarea id="description" class="form-control"></textarea></div>
+      <div class="mb-3"><label>Price (₹)</label><input id="price" class="form-control"></div>
+      <div class="mb-3"><label>Quantity</label><input id="quantity" class="form-control"></div>
+      <div class="mb-3"><label>Image URL</label><input id="image" class="form-control"></div>
+      <button class="btn btn-primary w-100" type="submit">Update Product</button>
+    </form>
+  </div>
+</div>
+
+<script>
+const urlParams = new URLSearchParams(window.location.search);
+const category = urlParams.get("category");
+const id = urlParams.get("id");
+
+async function loadProduct() {
+  const res = await fetch(`http://localhost:3030/admin/products/${category}/${id}`);
+  const p = await res.json();
+  document.getElementById("name").value = p.name;
+  document.getElementById("description").value = p.description;
+  document.getElementById("price").value = p.price;
+  document.getElementById("quantity").value = p.quantity;
+  document.getElementById("image").value = p.image;
+}
+
+document.getElementById("editForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const updatedData = {
+    name: document.getElementById("name").value,
+    description: document.getElementById("description").value,
+    price: document.getElementById("price").value,
+    quantity: document.getElementById("quantity").value,
+    image: document.getElementById("image").value
+  };
+  await fetch("http://localhost:3030/admin/update-product", {
+    method:"PUT",
+    headers:{"Content-Type":"application/json"},
+    body: JSON.stringify({category,id,updatedData})
+  });
+  alert("Product Updated!");
+  window.location.href="show-products.html";
+});
+
+loadProduct();
+</script>
+
+</body>
+</html>

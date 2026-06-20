@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+  <nav class="navbar navbar-dark bg-dark">
+    <span class="navbar-brand mb-0 h1 ms-3">User Management</span>
+    <a href="admin.html" class="btn btn-outline-light me-3">Back to Dashboard</a>
+  </nav>
+
+  <div class="container mt-4">
+    <h2 class="mb-3 text-center">All Registered Users</h2>
+
+    <!-- ✅ Added id="userTableBody" -->
+    <table class="table table-bordered table-striped table-hover align-middle text-center">
+      <thead class="table-dark">
+        <tr>
+          <th>#</th>
+          <th>Username</th>
+          <th>Email</th>
+          <th>Number</th>
+          <th>Address</th>
+          <th>Password</th>
+        </tr>
+      </thead>
+      <tbody id="userTableBody">
+        <!-- Data will be inserted here by JS -->
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ✅ Script placed at the bottom -->
+  <script>
+    async function loadUsers() {
+      try {
+        const response = await fetch('http://localhost:3030/user/get_all_users');
+        
+        // ✅ Check response type
+        if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+
+        const users = await response.json();
+        const tbody = document.getElementById('userTableBody');
+        tbody.innerHTML = ''; // Clear table first
+
+        users.forEach((user, index) => {
+          const tr = document.createElement('tr');
+          tr.innerHTML = `
+            <td>${index + 1}</td>
+            <td>${user.username}</td>
+            <td>${user.email}</td>
+            <td>${user.number}</td>
+            <td>${user.address}</td>
+            <td>${user.password}</td>
+          `;
+          tbody.appendChild(tr);
+        });
+
+      } catch (err) {
+        console.error('Error loading users:', err);
+      }
+    }
+
+    window.addEventListener('DOMContentLoaded', loadUsers);
+  </script>
+</body>
+</html>
